@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#513d52;--muted:#806b7d;--pink:#ed8eae;--deep:#c85f8c;--cream:#fffaf7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 10% 10%,#ffe2ed 0,transparent 28%),radial-gradient(circle at 90% 30%,#eee5ff 0,transparent 30%),linear-gradient(135deg,#fff8f5,#fff0f6 55%,#f7f0ff);overflow-x:hidden}
+main{width:min(900px,92%);margin:auto;padding:38px 0 28px}
+.card{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);border-radius:30px;box-shadow:0 18px 55px rgba(143,91,125,.12);backdrop-filter:blur(10px)}
+.hero{text-align:center;padding:75px 24px 58px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#f6c0d3;font-size:100px;opacity:.35}
+.hero:before{top:12px;left:25px;transform:rotate(-20deg)}.hero:after{right:25px;bottom:5px;transform:rotate(18deg)}
+.eyebrow,.mini{letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:#bd7192}
+.flower{font-size:3rem;margin:20px 0 8px;animation:float 3s ease-in-out infinite}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600}
+h1{font-size:clamp(2.8rem,8vw,5rem);line-height:1.08;margin:10px 0 18px}
+h1 span{color:var(--deep)}
+h2{font-size:clamp(2rem,5vw,2.7rem);line-height:1.15;margin:12px 0 20px}
+.lead{font-size:1.08rem;color:var(--muted)}
+p{line-height:1.85;color:#725f70;font-size:1rem}
+button{font:inherit;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(200,95,140,.22)}
+button:focus-visible{outline:3px solid #9c5a85;outline-offset:4px}
+.primary,.secondary,.yes,.not-yet{border-radius:999px;padding:14px 23px;font-weight:700}
+.primary{margin-top:22px;background:linear-gradient(110deg,#e990b0,#d77ca6);color:white;box-shadow:0 8px 20px #e9b4ca66}
+.primary span{margin-left:8px}
+.scroll-note{margin-top:30px;font-size:.8rem;color:#b18aa2}
+.section{margin-top:28px;padding:clamp(28px,6vw,55px)}
+#letter{scroll-margin-top:20px}
+.signature{font-family:'Playfair Display',serif;font-size:1.35rem;color:#bd668d;margin-top:25px}
+.signature span{font-size:1.5rem}
+.center{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.small-card{background:rgba(255,255,255,.75);border:1px solid #f8dce7;border-radius:23px;padding:25px}
+.small-card div{font-size:2rem}.small-card h3{margin:12px 0 5px;color:#9f5f7d}.small-card p{margin:0;font-size:.93rem}
+.breathe{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(247,238,255,.9))}
+.soft{background:#fff5fa;border-left:3px solid #e9a1bd;border-radius:0 15px 15px 0;padding:14px 18px}
+.secondary{background:#f7e5ee;color:#a55379;margin-top:8px}
+.reminder{font-family:'Playfair Display',serif;color:#b85f88;font-size:1.25rem;min-height:2rem;margin-bottom:0}
+.final{text-align:center;background:linear-gradient(145deg,#fff,#fff3f8 70%,#f7f1ff)}
+.final .flower{margin:0 0 10px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0 12px}
+.yes{background:linear-gradient(110deg,#e990b0,#c86a98);color:white;padding:16px 25px}
+.not-yet{background:#f3edf2;color:#765f72;padding:16px 25px}
+.choice{font-weight:600;color:#a6547b;min-height:1.5em}
+.tiny{font-size:.8rem;color:#a18c9d}
+footer{text-align:center;padding:30px 10px;color:#a9879d;font-size:.85rem}
+.sparkles:before,.sparkles:after{content:"✧  ·  ✦  ·  ✧  ·  ✦";position:fixed;top:10%;left:2%;color:#e5a8c2;opacity:.5;pointer-events:none;letter-spacing:18px;z-index:-1}
+.sparkles:after{top:auto;left:auto;right:2%;bottom:12%;transform:rotate(25deg)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:600px){main{padding-top:16px}.hero{padding:60px 20px 45px}.grid{grid-template-columns:1fr}.section{padding:28px 22px}.hero:before{font-size:65px;left:8px}.hero:after{font-size:65px;right:8px}}

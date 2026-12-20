@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>A Little Reminder For You 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <main>
+    <section class="hero card">
+      <div class="eyebrow">A tiny corner of the internet, made just for you, Chaklii</div>
+      <div class="flower">🌷</div>
+      <h1>Hey, Chaklii.<br><span>This is for you.</span></h1>
+      <p class="lead">Take a breath. You don't have to fix everything today.</p>
+      <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">A little note for me <span>↓</span></button>
+      <div class="scroll-note">made with care, just for you ♡</div>
+    </section>
+
+    <section id="letter" class="card section">
+      <div class="mini">💌 A note from someone who cares</div>
+      <h2>Please remember this...</h2>
+      <p>Chaklii, you are not a bad person just because life feels heavy right now. You are not a failure because some things went wrong, and you don't have to carry everybody's words or expectations.</p>
+      <p>You matter on your quiet days, your angry days, your confused days, and your happiest days. Your worth does not depend on how useful you feel, how many people you make happy, or how perfectly you handle everything.</p>
+      <p>You don't need to pretend you're okay for anyone. You deserve patience, kindness, and a chance to breathe. And you don't have to figure it all out tonight.</p>
+      <div class="signature">You are important. Always. <span>♡</span></div>
+    </section>
+
+    <section class="section">
+      <h2 class="center">A few things I hope you never forget</h2>
+      <div class="grid">
+        <article class="small-card"><div>🌼</div><h3>You are enough</h3><p>You don't have to prove your value to anyone.</p></article>
+        <article class="small-card"><div>🦋</div><h3>You can take your time</h3><p>It's okay to pause, rest, and find your words slowly.</p></article>
+        <article class="small-card"><div>☁️</div><h3>One hard chapter isn't your whole story</h3><p>Today doesn't decide what tomorrow can be.</p></article>
+        <article class="small-card"><div>🫶</div><h3>You don't have to do it alone</h3><p>There are people who want to listen, without judging.</p></article>
+      </div>
+    </section>
+
+    <section class="card section breathe">
+      <div class="mini">🌿 A tiny pause</div>
+      <h2>Let's make this moment a little softer.</h2>
+      <p>Unclench your shoulders if you can. Take one slow breath in, and let it out gently. You don't need to solve every problem right now.</p>
+      <p class="soft">Anger can be telling you that something hurt or felt unfair. You can listen to that feeling without letting it decide everything for you. When you're ready, you can choose what happens next.</p>
+      <button class="secondary" id="kindBtn">Give me a kind reminder</button>
+      <p id="reminder" class="reminder" aria-live="polite">You deserve the same kindness you give to others. 💗</p>
+    </section>
+
+    <section class="final card section">
+      <div class="flower">💗</div>
+      <div class="mini">No pressure. Just care.</div>
+      <h2>Can we take one small step?</h2>
+      <p>You don't have to explain everything or have a big conversation. Maybe it's just one message, one hello, or letting someone sit beside you.</p>
+      <p><strong>Would you like to let someone who cares about you know how you're feeling, whenever you're ready?</strong></p>
+      <div class="actions">
+        <button class="yes" id="yesBtn">Yes, one small step 💗</button>
+        <button class="not-yet" id="laterBtn">Not right now</button>
+      </div>
+      <p id="choice" class="choice" aria-live="polite"></p>
+      <p class="tiny">Both answers are okay. You are still loved and valued either way.</p>
+    </section>
+
+    <footer>Made with love for Chaklii · You matter more than you know 🌷</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
